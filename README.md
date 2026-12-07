@@ -1,6 +1,22 @@
 # MGame / Overdrive
 
-A native Rust rebuild of the original Crimsonland-style shooter. The original VB6 game is in `VBGame/`, the C# port is in `CSharpGame/`, and the new game lives in `src/`.
+**A fast, top-down arena shooter written in Rust** — and a complete rewrite of a Visual Basic 6 game from the Crimsonland era.
+
+Overdrive drops you into a forest clearing and keeps you moving: weave through **20 waves** of monsters, dash out of rocket fire, shove crates into a firing shelter, and bring down **three bosses** before the Overlord buries you in mortars. Then do it again in endless mode, or gather up to **eight players** in a direct-IP party where fallen teammates come back through contested revive beacons.
+
+## What makes it worth a look
+
+- **Rust all the way down.** Game, map editor, and dedicated server are one workspace on [Macroquad](https://macroquad.rs/), with a deterministic 120 Hz simulation kept independent of rendering and input.
+- **A campaign, not an endurance test.** 20 escalating waves with scripted boss battles on waves 7, 15, and 20 — the **Thorn Tyrant**, the **Brood Matriarch**, and the **Overlord** — then endless mode for anyone who wants the scaling to keep going.
+- **Five weapons with personality.** Rifle, shotgun, rail carbine, rockets, and grenades, each with magazines, reloads, spread, and its own way of rearranging the terrain.
+- **Twelve monster archetypes.** Nine regulars — from strafing acid spitters to mortar-lobbing brood bombers — plus the three bosses, all animated from the original sprite sheets.
+- **Maps you can actually make.** 18 built-in forest arenas, a built-in editor for grids up to 1024×1024 tiles, and legacy `.mmp` support so the original maps still load.
+- **Real online co-op.** 8-player rooms, host-tunable difficulty, spectator mode, and a headless Linux server that ships as a Docker image.
+- **Terrain that thinks.** Ponds stop bodies but not bullets, bushes slow you to 52% speed, and wooden crates are indestructible cover you can push right into a firefight.
+
+## History
+
+This began as a VB6 Crimsonland-style shooter, grew a half-finished C# port, and is now a complete Rust game — running on Windows today, with Linux and macOS supported through Macroquad. The [`VBGame/`](VBGame/) and [`CSharpGame/`](CSharpGame/) folders are kept for reference and are **not** part of the build; everything shipped comes from [`src/`](src/), and `dist/MGame-Overdrive/` is the packaged Windows release.
 
 ## Play
 
